@@ -1,0 +1,228 @@
+# COMMON
+info face="Tahoma" size=32 bold=1 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=1,1 outline=2
+common lineHeight=32 base=27 scaleW=512 scaleH=512 pages=1 packed=0 alphaChnl=1 redChnl=0 greenChnl=0 blueChnl=0 pxscale=4 width=2048 height=2048
+
+page id=0 file="nvmp\res\ui\gamebitmap_0.png"
+
+# Section: English, Symbols, Latin
+char id=32   x=225   y=259   width=5     height=36    xoffset=-2    yoffset=-2    xadvance=8 
+char id=33   x=158   y=259   width=10    height=36    xoffset=-1    yoffset=-2    xadvance=9 
+char id=34   x=328   y=222   width=15    height=36    xoffset=-1    yoffset=-2    xadvance=13
+char id=35   x=414   y=37    width=23    height=36    xoffset=-1    yoffset=-2    xadvance=21
+char id=36   x=420   y=148   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=37   x=0     y=0     width=33    height=36    xoffset=-1    yoffset=-2    xadvance=31
+char id=38   x=438   y=0     width=24    height=36    xoffset=-1    yoffset=-2    xadvance=20
+char id=39   x=199   y=259   width=9     height=36    xoffset=-1    yoffset=-2    xadvance=7 
+char id=40   x=408   y=222   width=14    height=36    xoffset=-1    yoffset=-2    xadvance=12
+char id=41   x=232   y=222   width=15    height=36    xoffset=-2    yoffset=-2    xadvance=12
+char id=42   x=233   y=185   width=18    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=43   x=490   y=74    width=21    height=36    xoffset=0     yoffset=-2    xadvance=21
+char id=44   x=43    y=259   width=13    height=36    xoffset=-3    yoffset=-2    xadvance=8 
+char id=45   x=499   y=223   width=13    height=36    xoffset=-1    yoffset=-2    xadvance=11
+char id=46   x=500   y=148   width=10    height=36    xoffset=-1    yoffset=-2    xadvance=8 
+char id=47   x=198   y=222   width=16    height=36    xoffset=-1    yoffset=-2    xadvance=15
+char id=48   x=64    y=111   width=20    height=36    xoffset=-2    yoffset=-2    xadvance=17
+char id=49   x=76    y=222   width=17    height=36    xoffset=0     yoffset=-2    xadvance=17
+char id=50   x=440   y=148   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=51   x=460   y=148   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=52   x=379   y=111   width=20    height=36    xoffset=-2    yoffset=-2    xadvance=17
+char id=53   x=480   y=148   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=54   x=0     y=185   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=55   x=20    y=185   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=56   x=190   y=111   width=20    height=36    xoffset=-2    yoffset=-2    xadvance=17
+char id=57   x=169   y=111   width=20    height=36    xoffset=-2    yoffset=-2    xadvance=17
+char id=58   x=189   y=259   width=9    height=36    xoffset=0     yoffset=-2    xadvance=11
+char id=59   x=84    y=259   width=12    height=36    xoffset=-2    yoffset=-2    xadvance=9 
+char id=60   x=160   y=74    width=21    height=36    xoffset=0     yoffset=-2    xadvance=21
+char id=61   x=248   y=74    width=21    height=36    xoffset=0     yoffset=-2    xadvance=21
+char id=62   x=226   y=74    width=21    height=36    xoffset=0     yoffset=-2    xadvance=21
+char id=63   x=94    y=222   width=17    height=36    xoffset=-1    yoffset=-2    xadvance=15
+char id=64   x=335   y=0     width=26    height=36    xoffset=-1    yoffset=-2    xadvance=24
+char id=65   x=366   y=37    width=23    height=36    xoffset=-3    yoffset=-2    xadvance=18
+char id=66   x=182   y=74    width=21    height=36    xoffset=-1    yoffset=-2    xadvance=18
+char id=67   x=138   y=74    width=21    height=36    xoffset=-2    yoffset=-2    xadvance=17
+char id=68   x=0     y=74    width=22    height=36    xoffset=-1    yoffset=-2    xadvance=20
+char id=69   x=252   y=185   width=18    height=36    xoffset=-1    yoffset=-2    xadvance=16
+char id=70   x=214   y=184   width=18    height=36    xoffset=-1    yoffset=-2    xadvance=15
+char id=71   x=23    y=74    width=22    height=36    xoffset=-2    yoffset=-2    xadvance=19
+char id=72   x=270   y=74    width=21    height=36    xoffset=-1    yoffset=-2    xadvance=21
+char id=73   x=344   y=222   width=15    height=36    xoffset=-1    yoffset=-2    xadvance=13
+char id=74   x=147   y=222   width=16    height=36    xoffset=-2    yoffset=-2    xadvance=13
+char id=75   x=92    y=74    width=22    height=36    xoffset=-1    yoffset=-2    xadvance=18
+char id=76   x=176   y=185   width=18    height=36    xoffset=-1    yoffset=-2    xadvance=15
+char id=77   x=362   y=0     width=25    height=36    xoffset=-1    yoffset=-2    xadvance=23
+char id=78   x=46    y=74    width=22    height=36    xoffset=-1    yoffset=-2    xadvance=20
+char id=79   x=125   y=37    width=24    height=36    xoffset=-2    yoffset=-2    xadvance=20
+char id=80   x=106   y=111   width=20    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=81   x=75    y=37    width=24    height=36    xoffset=-2    yoffset=-2    xadvance=20
+char id=82   x=270   y=37    width=23    height=36    xoffset=-1    yoffset=-2    xadvance=19
+char id=83   x=127   y=111   width=20    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=84   x=148   y=111   width=20    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=85   x=314   y=74    width=21    height=36    xoffset=-1    yoffset=-2    xadvance=20
+char id=86   x=246   y=37    width=23    height=36    xoffset=-3    yoffset=-2    xadvance=17
+char id=87   x=100   y=0     width=31    height=36    xoffset=-3    yoffset=-2    xadvance=25
+char id=88   x=174   y=37    width=23    height=36    xoffset=-3    yoffset=-2    xadvance=18
+char id=89   x=150   y=37    width=23    height=36    xoffset=-3    yoffset=-2    xadvance=17
+char id=90   x=211   y=111   width=20    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=91   x=29    y=259   width=13    height=36    xoffset=0     yoffset=-2    xadvance=12
+char id=92   x=164   y=222   width=16    height=36    xoffset=0     yoffset=-2    xadvance=15
+char id=93   x=15    y=259   width=13    height=36    xoffset=-1    yoffset=-2    xadvance=12
+char id=94   x=115   y=74    width=22    height=36    xoffset=0     yoffset=-2    xadvance=21
+char id=95   x=462   y=37    width=22    height=36    xoffset=-3    yoffset=-2    xadvance=17
+char id=96   x=73    y=259   width=11    height=36    xoffset=1     yoffset=-2    xadvance=14
+char id=97   x=346   y=185   width=18    height=36    xoffset=-2    yoffset=-2    xadvance=17
+char id=98   x=421   y=111   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=18
+char id=99   x=328   y=185   width=18    height=36    xoffset=-2    yoffset=-2    xadvance=15
+char id=100  x=441   y=111   width=19    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=101  x=463   y=111   width=19    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=102  x=248   y=222   width=15    height=36    xoffset=-2    yoffset=-2    xadvance=10
+char id=103  x=481   y=111   width=19    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=104  x=0     y=148   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=18
+char id=105  x=500   y=111   width=9    height=36    xoffset=-1     yoffset=-2    xadvance=10
+char id=106  x=438   y=222   width=14    height=36    xoffset=-4    yoffset=-2    xadvance=11
+char id=107  x=20    y=148   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=108  x=136   y=259   width=11    height=36    xoffset=-1    yoffset=-2    xadvance=9
+char id=109  x=223   y=0     width=27    height=36    xoffset=-1    yoffset=-2    xadvance=25
+char id=110  x=40    y=148   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=18
+char id=111  x=232   y=111   width=20    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=112  x=60    y=148   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=113  x=80    y=148   width=19    height=36    xoffset=-2    yoffset=-2    xadvance=15
+char id=114  x=376   y=222   width=15    height=36    xoffset=-1    yoffset=-2    xadvance=12
+char id=115  x=112   y=222   width=17    height=36    xoffset=-2    yoffset=-2    xadvance=14
+char id=116  x=360   y=222   width=15    height=36    xoffset=-2    yoffset=-2    xadvance=12
+char id=117  x=442   y=185   width=18    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=118  x=100   y=148   width=19    height=36    xoffset=-2    yoffset=-2    xadvance=15
+char id=119  x=307   y=0     width=27    height=36    xoffset=-2    yoffset=-2    xadvance=23
+char id=120  x=43    y=111   width=20    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=121  x=120   y=148   width=19    height=36    xoffset=-2    yoffset=-2    xadvance=15
+char id=122  x=404   y=185   width=18    height=36    xoffset=-2    yoffset=-2    xadvance=14
+char id=123  x=140   y=148   width=19    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=124  x=179   y=259   width=8     height=36    xoffset=2     yoffset=-2    xadvance=18
+char id=125  x=160   y=148   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=16
+char id=126  x=342   y=37    width=23    height=36    xoffset=-1    yoffset=-2    xadvance=21
+char id=160  x=219   y=259   width=5     height=36    xoffset=-2    yoffset=-2    xadvance=8 
+char id=161  x=147   y=259   width=10    height=36    xoffset=-1    yoffset=-2    xadvance=9 
+char id=162  x=423   y=185   width=18    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=163  x=200   y=148   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=164  x=220   y=148   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=165  x=292   y=74    width=21    height=36    xoffset=-2    yoffset=-2    xadvance=17
+char id=166  x=169   y=259   width=9     height=36    xoffset=4     yoffset=-2    xadvance=17
+char id=167  x=240   y=148   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=168  x=483   y=222   width=14    height=36    xoffset=0     yoffset=-2    xadvance=14
+char id=169  x=279   y=0     width=27    height=36    xoffset=-1    yoffset=-2    xadvance=24
+char id=170  x=215   y=222   width=16    height=36    xoffset=-2    yoffset=-2    xadvance=13
+char id=171  x=260   y=148   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=18
+char id=172  x=446   y=74    width=21    height=36    xoffset=0     yoffset=-2    xadvance=21
+char id=173  x=57    y=259   width=13    height=36    xoffset=-1    yoffset=-2    xadvance=11
+char id=174  x=251   y=0     width=27    height=36    xoffset=-1    yoffset=-2    xadvance=24
+char id=175  x=485   y=37    width=22    height=36    xoffset=-3    yoffset=-2    xadvance=17
+char id=176  x=312   y=222   width=15    height=36    xoffset=-1    yoffset=-2    xadvance=14
+char id=177  x=336   y=74    width=21    height=36    xoffset=0     yoffset=-2    xadvance=21
+char id=178  x=392   y=222   width=15    height=36    xoffset=0     yoffset=-2    xadvance=14
+char id=179  x=0     y=259   width=14    height=36    xoffset=0     yoffset=-2    xadvance=14
+char id=180  x=123   y=259   width=12    height=36    xoffset=2     yoffset=-2    xadvance=14
+char id=181  x=280   y=148   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=182  x=300   y=148   width=19    height=36    xoffset=-2    yoffset=-2    xadvance=17
+char id=183  x=209   y=259   width=9     height=36    xoffset=0     yoffset=-2    xadvance=9 
+char id=184  x=499   y=185   width=12    height=36    xoffset=1     yoffset=-2    xadvance=14
+char id=185  x=423   y=222   width=14    height=36    xoffset=0     yoffset=-2    xadvance=14
+char id=186  x=130   y=222   width=16    height=36    xoffset=-1    yoffset=-2    xadvance=14
+char id=187  x=320   y=148   width=19    height=36    xoffset=0     yoffset=-2    xadvance=18
+char id=188  x=132   y=0     width=30    height=36    xoffset=0     yoffset=-2    xadvance=29
+char id=189  x=34    y=0     width=32    height=36    xoffset=-1    yoffset=-2    xadvance=29
+char id=190  x=67    y=0     width=32    height=36    xoffset=-1    yoffset=-2    xadvance=29
+char id=191  x=290   y=185   width=18    height=36    xoffset=-2    yoffset=-2    xadvance=15
+char id=192  x=198   y=37    width=23    height=36    xoffset=-3    yoffset=-2    xadvance=18
+char id=193  x=488   y=0     width=23    height=36    xoffset=-3    yoffset=-2    xadvance=18
+char id=194  x=390   y=37    width=23    height=36    xoffset=-3    yoffset=-2    xadvance=18
+char id=195  x=222   y=37    width=23    height=36    xoffset=-3    yoffset=-2    xadvance=18
+char id=196  x=294   y=37    width=23    height=36    xoffset=-3    yoffset=-2    xadvance=18
+char id=197  x=318   y=37    width=23    height=36    xoffset=-3    yoffset=-2    xadvance=18
+char id=198  x=163   y=0     width=30    height=36    xoffset=-3    yoffset=-2    xadvance=26
+char id=199  x=380   y=74    width=21    height=36    xoffset=-2    yoffset=-2    xadvance=17
+char id=200  x=461   y=185   width=18    height=36    xoffset=-1    yoffset=-2    xadvance=16
+char id=201  x=480   y=185   width=18    height=36    xoffset=-1    yoffset=-2    xadvance=16
+char id=202  x=0     y=222   width=18    height=36    xoffset=-1    yoffset=-2    xadvance=16
+char id=203  x=19    y=222   width=18    height=36    xoffset=-1    yoffset=-2    xadvance=16
+char id=204  x=264   y=222   width=15    height=36    xoffset=-1    yoffset=-2    xadvance=13
+char id=205  x=280   y=222   width=15    height=36    xoffset=-1    yoffset=-2    xadvance=13
+char id=206  x=181   y=222   width=16    height=36    xoffset=-2    yoffset=-2    xadvance=13
+char id=207  x=296   y=222   width=15    height=36    xoffset=-1    yoffset=-2    xadvance=13
+char id=208  x=25    y=37    width=24    height=36    xoffset=-2    yoffset=-2    xadvance=20
+char id=209  x=69    y=74    width=22    height=36    xoffset=-1    yoffset=-2    xadvance=20
+char id=210  x=463   y=0     width=24    height=36    xoffset=-2    yoffset=-2    xadvance=20
+char id=211  x=413   y=0     width=24    height=36    xoffset=-2    yoffset=-2    xadvance=20
+char id=212  x=388   y=0     width=24    height=36    xoffset=-2    yoffset=-2    xadvance=20
+char id=213  x=100   y=37    width=24    height=36    xoffset=-2    yoffset=-2    xadvance=20
+char id=214  x=50    y=37    width=24    height=36    xoffset=-2    yoffset=-2    xadvance=20
+char id=215  x=204   y=74    width=21    height=36    xoffset=0     yoffset=-2    xadvance=21
+char id=216  x=0     y=37    width=24    height=36    xoffset=-2    yoffset=-2    xadvance=20
+char id=217  x=358   y=74    width=21    height=36    xoffset=-1    yoffset=-2    xadvance=19
+char id=218  x=402   y=74    width=21    height=36    xoffset=-1    yoffset=-2    xadvance=19
+char id=219  x=424   y=74    width=21    height=36    xoffset=-1    yoffset=-2    xadvance=19
+char id=220  x=468   y=74    width=21    height=36    xoffset=-1    yoffset=-2    xadvance=19
+char id=221  x=438   y=37    width=23    height=36    xoffset=-3    yoffset=-2    xadvance=17
+char id=222  x=253   y=111   width=20    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=223  x=274   y=111   width=20    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=224  x=119   y=185   width=18    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=225  x=100   y=185   width=18    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=226  x=271   y=185   width=18    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=227  x=195   y=185   width=18    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=228  x=309   y=185   width=18    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=229  x=366   y=185   width=18    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=230  x=194   y=0     width=28    height=36    xoffset=-2    yoffset=-2    xadvance=24
+char id=231  x=385   y=185   width=18    height=36    xoffset=-2    yoffset=-2    xadvance=14
+char id=232  x=180   y=148   width=19    height=36    xoffset=-2    yoffset=-2    xadvance=15
+char id=233  x=340   y=148   width=19    height=36    xoffset=-2    yoffset=-2    xadvance=15
+char id=234  x=360   y=148   width=19    height=36    xoffset=-2    yoffset=-2    xadvance=15
+char id=235  x=380   y=148   width=19    height=36    xoffset=-2    yoffset=-2    xadvance=15
+char id=236  x=97    y=259   width=12    height=36    xoffset=-2    yoffset=-2    xadvance=8 
+char id=237  x=110   y=259   width=12    height=36    xoffset=-1    yoffset=-2    xadvance=8 
+char id=238  x=468   y=222   width=14    height=36    xoffset=-3    yoffset=-2    xadvance=8 
+char id=239  x=453   y=222   width=14    height=36    xoffset=-3    yoffset=-2    xadvance=8 
+char id=240  x=85    y=111   width=20    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=241  x=400   y=148   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=242  x=22    y=111   width=20    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=243  x=295   y=111   width=20    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=244  x=316   y=111   width=20    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=245  x=337   y=111   width=20    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=246  x=358   y=111   width=20    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=247  x=0     y=111   width=21    height=36    xoffset=0     yoffset=-2    xadvance=21
+char id=248  x=400   y=111   width=20    height=36    xoffset=-2    yoffset=-2    xadvance=16
+char id=249  x=38    y=222   width=18    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=250  x=57    y=222   width=18    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=251  x=138   y=185   width=18    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=252  x=157   y=185   width=18    height=36    xoffset=-1    yoffset=-2    xadvance=17
+char id=253  x=40    y=185   width=19    height=36    xoffset=-2    yoffset=-2    xadvance=15
+char id=254  x=60    y=185   width=19    height=36    xoffset=-1    yoffset=-2    xadvance=16
+char id=255  x=80    y=185   width=19    height=36    xoffset=-2    yoffset=-2    xadvance=15
+
+
+# Section: Special NV:MP Characters
+
+# Private-Use \uE000:  Spark
+char id=57344 x=5   y=360    width=30    height=36   xoffset=0     yoffset=0     xadvance=30
+
+# Private-Use \uE001:  Shield
+char id=57345 x=48   y=359   width=28    height=36   xoffset=0     yoffset=-1     xadvance=28
+
+# Private Use \uE002:  Marker
+char id=57346 x=90   y=365   width=28    height=27   xoffset=0     yoffset=0     xadvance=28
+
+# Private Use \uE003:  Flame
+char id=57347 x=133   y=352   width=35    height=43   xoffset=0     yoffset=-4     xadvance=35
+
+# Private Use \uE004:  Skull
+char id=57348 x=177   y=352   width=37    height=43   xoffset=0     yoffset=-2     xadvance=37
+
+# Private Use \uE005:  Toolbox
+char id=57349 x=226   y=354   width=39    height=39   xoffset=0     yoffset=-1     xadvance=39
+
+# Private Use \uE005:  Target
+char id=57350 x=279   y=358   width=33    height=33   xoffset=0     yoffset=-1     xadvance=34
+
+# Private Use \uE005:  Glint
+char id=57351 x=333   y=341   width=122   height=64   xoffset=0     yoffset=-1     xadvance=122
+
+# FOOTER: You can add more pages here to be parsed. The game will search for pages that contain the specified character ID
+#         (which is first come first served as an override, if page 0 defines 255, page 1 cannot have 255 unless page 1 is unloaded)

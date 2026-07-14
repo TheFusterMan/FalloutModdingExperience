@@ -1,0 +1,22 @@
+# This file is used by Fallout NV to keep track of your downloaded content.
+# Please do not modify this file.
+FalloutNV.esm
+CaravanPack.esm
+ClassicPack.esm
+TribalPack.esm
+MercenaryPack.esm
+DeadMoney.esm
+HonestHearts.esm
+OldWorldBlues.esm
+LonesomeRoad.esm
+GunRunnersArsenal.esm
+FalloutNV_lang.esp
+CaravanPack_lang.esp
+ClassicPack_lang.esp
+TribalPack_lang.esp
+MercenaryPack_lang.esp
+DeadMoney_lang.esp
+HonestHearts_lang.esp
+OldWorldBlues_lang.esp
+LonesomeRoad_lang.esp
+GunRunnersArsenal_lang.esp

@@ -1,0 +1,15 @@
+/Fallout New Vegas/
+
+/MO2/webcache/
+/MO2/logs/
+/MO2/downloads/
+/MO2/mods/
+/MO2/overwrite/
+/MO2/ModOrganizer.ini
+/MO2/categories.dat
+
+/MO2/profiles/*/saves/
+/MO2/profiles/*/*.bak
+
+/MO2/*.dll
+/MO2/dlls/
